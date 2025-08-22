@@ -51,8 +51,12 @@
   }
 }
 </script>
+<!-- Adicionado Babel para transpilação de JSX/TSX no navegador -->
+<script src="https://unpkg.com/@babel/standalone@7/babel.min.js"></script>
 </head>
   <body class="bg-gradient-to-br from-sky-200 to-indigo-300">
     <div id="root"></div>
+    <!-- Adicionado o ponto de entrada para a aplicação React, com o tipo 'text/babel' -->
+    <script type="text/babel" data-type="module" src="index.tsx"></script>
   </body>
 </html>
